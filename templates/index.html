@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="hero">
+
+  <div class="hero-left">
+    <h1>Hi, I’m <span>{{ data.name }}</span></h1>
+
+    <h3>Python · Data Science · Machine Learning · Backend</h3>
+
+    <p>
+      I am a B.Tech Computer Science Engineering student with a strong interest in
+      Data Science, Machine Learning, and Python Developer. I have hands-on
+      experience with Python (Advanced) and use it for problem-solving, data
+      handling, and application development.
+    </p>
+
+    <p>
+      Currently, I am learning Python Full Stack Development in a structured and
+      professional manner, along with working on Machine Learning projects
+      involving real-world datasets. I am proficient in SQL and MongoDB and focus
+      on writing clean, efficient, and scalable code.
+    </p>
+
+    <p>
+      I am actively seeking opportunities to grow as a Python Developer /
+      Data Science & Machine Learning and contribute to impactful projects.
+    </p>
+
+    <div class="buttons">
+      <a href="/projects" class="btn-primary">View Projects</a>
+      <a href="{{ url_for('static', filename='resume/Amit_sharma_resume.docx') }}"
+   class="btn-secondary"
+   download>
+   Download Resume
+</a>
+
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img src="{{ url_for('static', filename='images/amit.png.jpeg') }}">
+  </div>
+
+</section>
+
+{% endblock %}

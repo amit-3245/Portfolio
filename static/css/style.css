@@ -1,0 +1,223 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= GLOBAL ================= */
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(180deg, #f4f8ff, #ffffff);
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: #2563eb;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* ================= HEADER / NAVBAR ================= */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.navbar a {
+  margin-left: 22px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+}
+
+.navbar a:hover {
+  color: #2563eb;
+}
+
+.contact-btn {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: #ffffff !important;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+/* ================= MAIN ================= */
+main {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 40px;
+}
+
+/* ================= SECTIONS (ALL PAGES) ================= */
+section {
+  background: linear-gradient(135deg, #f8fbff, #ffffff);
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+  margin-bottom: 40px;
+}
+
+section h2 {
+  font-size: 26px;
+  margin-bottom: 18px;
+  color: #0f172a;
+}
+
+section p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+/* ================= HERO (HOME PAGE) ================= */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: linear-gradient(90deg, #eef4ff, #ffffff);
+}
+
+.hero-left {
+  width: 60%;
+}
+
+.hero-left h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.hero-left h1 span {
+  color: #2563eb;
+}
+
+.hero-left h3 {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 18px;
+}
+
+.hero-left p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ===== BADGE ===== */
+.badge {
+  display: inline-block;
+  background: #e0ebff;
+  color: #2563eb;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+/* ===== HERO BUTTONS ===== */
+.hero-buttons {
+  margin-top: 18px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.btn-secondary {
+  border: 1px solid #c7d2fe;
+  color: #2563eb;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+/* ===== STATS ===== */
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 22px;
+}
+
+.hero-stats h4 {
+  font-size: 20px;
+  color: #0f172a;
+}
+
+.hero-stats p {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* ===== HERO IMAGE ===== */
+.hero-right img {
+  width: 260px;
+  border-radius: 18px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* ================= CONTACT PAGE ================= */
+.contact-section p {
+  font-size: 15px;
+}
+
+.contact-section a {
+  word-break: break-all;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .top-header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+  }
+
+  .navbar a {
+    margin-left: 14px;
+  }
+
+  main {
+    padding: 0 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-left,
+  .hero-right {
+    width: 100%;
+  }
+
+  .hero-right img {
+    margin-top: 20px;
+  }
+}
